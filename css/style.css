@@ -1,7 +1,31 @@
-/*CSS RESET*/
 
+
+/* root é para declarar variáveis globais que podem ser usadas em todo o CSS. As variáveis são definidas com dois traços (--) e podem ser referenciadas usando a função var(). */
+:root {
+    /* fundo */
+   --background-primary-color: #ffffff;
+   --background-secondary-color: #f5f5f5;
+   --background-tertiary-color: #000000;
+
+   /* botões */
+   --button-primary-color: #8F0101;
+   --button-secondary-color: #B81515;
+
+   /* cores de textos */
+    --text-primary-color: #222222;
+    --text-second-color: #ffffff;
+    
+}
+
+
+/*CSS RESET*/
 body, img, h1, p, fieldset, legend, input, select, textarea, button {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
+
+h1 {
+    color: var(--button-primary-color)
+}
+
